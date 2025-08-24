@@ -24,7 +24,7 @@
             }
             else if (input == "no")
             {
-                Console.WriteLine("Your Exam Is Created Succsefully !");
+                Console.WriteLine("Your Exam Is Created Succsefully!");
             }
 
         }
