@@ -15,8 +15,6 @@ namespace Exam02
         public Answer[]? AnswerList { get; set; }
         public Answer? RightAnswer { get; set; }
         public Answer? UserAnswer { get; set; }
-        public int TotalMarksOfQuestion { get; set; }
-        public double Grade { get; set; }
         #endregion
 
         #region Method
